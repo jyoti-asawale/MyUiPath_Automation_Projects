@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Invoice Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "vsoOUr7Vd0WgeBK5BIDvWg",
+  "Reference": "WhbD191S4k2BVgYPX4Fnnw/vsoOUr7Vd0WgeBK5BIDvWg",
+  "ParentRef": "WhbD191S4k2BVgYPX4Fnnw/vRb_pIqDUUSqpZ8shGLXLA",
+  "Created": "2025-08-21T11:00:07.3469478Z",
+  "Updated": "2025-08-21T11:00:07.3469478Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

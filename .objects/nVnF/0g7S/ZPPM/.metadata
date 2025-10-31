@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Exercise_Input_Output_Activities - UiPath Stu",
+  "Type": "Screen",
+  "Id": "ZPPMbIoY_EmTT2yFyyuHRA",
+  "Reference": "WhbD191S4k2BVgYPX4Fnnw/ZPPMbIoY_EmTT2yFyyuHRA",
+  "ParentRef": "WhbD191S4k2BVgYPX4Fnnw/0g7SNgreMkmzGL6LyMXCaw",
+  "Created": "2025-08-21T05:44:11.0146079Z",
+  "Updated": "2025-08-21T05:44:11.0146079Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

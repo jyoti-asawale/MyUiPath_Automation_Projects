@@ -1,0 +1,66 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_items&Sequence_1",
+        "VendorTaxID&Sequence_2",
+        "InvoiceItem&Sequence_2",
+        "Total&Sequence_2",
+        "InvoiceDate&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_VendorTaxID",
+        "argument1",
+        "argument2"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Extract_InvoiceDetails.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "extractDT&Sequence_3"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_VendorTaxID",
+        "out_InvoiceItem",
+        "out_Total",
+        "out_Date"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "SearchForCurrentInvoice.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [
+        "in_InvoiceNumber"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "LoginToAcmeWebsite.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Username&Sequence_1",
+        "Password&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

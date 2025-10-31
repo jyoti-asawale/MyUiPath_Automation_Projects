@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Vendor Tax ID",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "UNSV0ZNBukGuE8DJgdW45w",
+  "Reference": "WhbD191S4k2BVgYPX4Fnnw/UNSV0ZNBukGuE8DJgdW45w",
+  "ParentRef": "WhbD191S4k2BVgYPX4Fnnw/vvChxpigDEe5rdQ1qWlbyA",
+  "Created": "2025-08-21T11:16:49.5736494Z",
+  "Updated": "2025-08-21T11:16:49.5736494Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
