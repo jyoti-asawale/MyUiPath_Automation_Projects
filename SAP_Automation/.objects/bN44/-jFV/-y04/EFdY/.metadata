@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Toolbar tbar[1](1)",
+  "Type": "Element",
+  "Id": "EFdYgt_EaEih34w2YJQ2Qw",
+  "Reference": "lfmjkmFdKUSuFm_XIeg8WA/EFdYgt_EaEih34w2YJQ2Qw",
+  "ParentRef": "lfmjkmFdKUSuFm_XIeg8WA/-y043qjQtk2rCCvoDz3tLw",
+  "Created": "2025-10-31T06:23:59.3080601Z",
+  "Updated": "2025-10-31T06:23:59.3080601Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

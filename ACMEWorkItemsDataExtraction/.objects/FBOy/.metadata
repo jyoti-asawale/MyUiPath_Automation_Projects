@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge ACME System 1 - Log In",
+  "Type": "App",
+  "Id": "FBOypOvZpU-zqkzHUSC4VQ",
+  "Reference": "RxT2ZE9O3UGvlbsHjCwvBQ/FBOypOvZpU-zqkzHUSC4VQ",
+  "Created": "2025-08-26T11:18:37.3747902Z",
+  "Updated": "2025-08-26T11:18:37.3747902Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Input",
+  "Type": "Screen",
+  "Id": "N3p2v2N8KkC2lzXDUpWDeg",
+  "Reference": "rTPLsyFyzkiqoIRBPdrQ8g/N3p2v2N8KkC2lzXDUpWDeg",
+  "ParentRef": "rTPLsyFyzkiqoIRBPdrQ8g/A_qTvJSDQUSmJClwWCtVOg",
+  "Created": "2025-10-14T06:16:36.7341555Z",
+  "Updated": "2025-10-14T06:16:36.7341555Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

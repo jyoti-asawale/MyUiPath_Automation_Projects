@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hbsuuhvvwEGGJdbNSDsYdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="global.jdsports.com" CVScreenId="95c0b9d2-6f08-462d-acab-0a164bd8f947" CvTextArea="996, 254, 126, 11" CvTextArgument="Search... Puma Suede" CvType="Text" DesignTimeRectangle="987, 240, 310, 40" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='srchInput' tag='INPUT' type='text' class='' placeholder='Search... Puma Suede' aaname='' /&gt;" Guid="c04d3d46-a62b-4d16-b608-602c9cf39e84" ScopeSelectorArgument="&lt;html app='chrome.exe' title='JD Sports Global' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5d6a50e051c99ef7fc442aec97d9e4ed.png" xmlns="">0E9TgXo07YEeTyBuzupKJew</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

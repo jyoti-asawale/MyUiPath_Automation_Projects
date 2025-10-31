@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Accept",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "OU7QdUZHhkCbPjA1BeZXDQ",
+  "Reference": "LS3oj8RkCUq_wcxGeISCqA/OU7QdUZHhkCbPjA1BeZXDQ",
+  "ParentRef": "LS3oj8RkCUq_wcxGeISCqA/3jShKe1IY0qpgM6h4GgZ5Q",
+  "Created": "2025-08-18T07:01:40.5223001Z",
+  "Updated": "2025-08-18T07:01:40.5223001Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

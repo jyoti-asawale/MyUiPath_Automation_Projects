@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Automation Explorer (v2023.10) Course  UiPath Academy",
+  "Type": "App",
+  "Id": "L6AhtOzoy0qH5Bm7yigE5Q",
+  "Reference": "cL4L3seXmUe3S96Oj2hy6g/L6AhtOzoy0qH5Bm7yigE5Q",
+  "Created": "2025-08-22T07:08:05.079901Z",
+  "Updated": "2025-08-22T07:08:05.079901Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

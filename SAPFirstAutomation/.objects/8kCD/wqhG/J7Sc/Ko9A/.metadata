@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TableControl SAPLMEGUIT…(2)",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "Ko9A9xuXQk2rhNGrxFVAxw",
+  "Reference": "sku5gUJGK0mqYKZ5ptZcbw/Ko9A9xuXQk2rhNGrxFVAxw",
+  "ParentRef": "sku5gUJGK0mqYKZ5ptZcbw/J7ScBH5Gk0eomlG_HXZzrQ",
+  "Created": "2025-09-03T06:47:29.5761507Z",
+  "Updated": "2025-09-03T06:47:29.5761507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

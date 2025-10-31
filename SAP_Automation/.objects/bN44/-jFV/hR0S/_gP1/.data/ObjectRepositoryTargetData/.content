@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6KzM-TRtjE25CowP7mS1iA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="490, 325, 31, 13" ElementVisibilityArgument="Interactive" Guid="0f06e2b4-1da5-4731-b9e5-a45246a6ab86" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAANCAYAAABRsLWpAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACoSURBVDhPY1h9+M5//shF/zlCFtAdM4AItczV/zedevT/2buv/+kJGEAWf//5B8qlL2AA+XigAAO9gxoZMEBpOOhefwlr4kDGSmmroKopAxiWF8458T+8ez+Uhx2AHEANQJbl1AJEW25buQUj+NExSC8pgGjLQfG84vBdKA8TgNIKqSFGtWCnueWgoAdhbIAYy0Ghh6yGZJ+Dgh5bViPW5yDHQ9T9/w8AgYGxa1X/YT8AAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='EKKO: Display of Entries Found' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 319, 41, 33" Guid="a32f528c-c340-44fa-ba20-ebfacc061abc" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACkAAAAhCAYAAABEM4KbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEiSURBVFhH7Zi7CsIwFIY7+hy+h28h+Abujj5DX8HBUVwEcXdwkY6OgouDi3hZJGPkxySUNmlOb/YE+sE/pKTlS85poI0er7fknl6yqYQhKYSQ3BOG5GC8lNwTbZOrvD0/kiPwgl+kxqzpJZvCSMabk7Vp0xlO12r2fzGSs8VRTuK9GtmBaBeUkuwKr+RovsuVPRvc2yZeSfTh6nBRozzo5bYrULvcbCRRcsQGRRLVoCxEnzDJ+a6u/CDvJEpuO4KoO4lFFs3Tgjackq4XBg9LQ5UELtEiQfC3ndRkRX2CgCSJB9XpySxalCIIyJIuqkgC3U4UjKRelU6RWJqqkmUwki5YHeYudFmKglZpE68kB3rJpghDMohPWtvbyi0B/GYR8gtjt4nPr0sh/gAAAABJRU5ErkJggg==" SearchSteps="Image" TargetType="ImageBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f023899462dc75a41ddd3ff0de0f4523.png" xmlns="">0UB4cXbVeokOL8oS7-44aWA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SAPClickToolbarButton</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

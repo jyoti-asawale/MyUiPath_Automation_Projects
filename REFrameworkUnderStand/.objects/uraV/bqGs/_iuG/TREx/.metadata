@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Delhi",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TRExs7L380ivOw8rbA-CUA",
+  "Reference": "tvHKvoHw-UiKJ9IB0n5o2Q/TRExs7L380ivOw8rbA-CUA",
+  "ParentRef": "tvHKvoHw-UiKJ9IB0n5o2Q/_iuGtblvSUKmtm6Nr4xBRw",
+  "Created": "2025-08-29T08:55:09.0206067Z",
+  "Updated": "2025-08-29T08:55:09.0206067Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

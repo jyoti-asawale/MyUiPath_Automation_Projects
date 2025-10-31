@@ -1,0 +1,13 @@
+﻿{
+  "Name": "saplogon.exe EKKO Disp…",
+  "Type": "Element",
+  "Id": "sGmQxLCa8EKfiTa3V4WwAw",
+  "Reference": "lfmjkmFdKUSuFm_XIeg8WA/sGmQxLCa8EKfiTa3V4WwAw",
+  "ParentRef": "lfmjkmFdKUSuFm_XIeg8WA/hR0S04wh5EOoufVwsvbLig",
+  "Created": "2025-10-31T06:31:50.1088736Z",
+  "Updated": "2025-10-31T06:31:50.1088736Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

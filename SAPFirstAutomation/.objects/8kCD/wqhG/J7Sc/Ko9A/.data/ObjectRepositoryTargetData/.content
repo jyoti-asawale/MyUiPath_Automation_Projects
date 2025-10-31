@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ebL57An9pUKN_oesOt3tlA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="375, 537, 1451, 323" DesignTimeScaleFactor="1" ElementType="Table" FullSelectorArgument="&lt;sap id='usr/subSUB0:SAPLMEGUI:0013/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1211/tblSAPLMEGUITC_1211' /&gt;" Guid="9f1b78b1-25c3-4913-a5db-6f6daa494980" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Purchase Order' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d1651fbd660ba651a557313bbe82b896.png" xmlns="">01-8D7sOmzk63kyKNGParrQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SAPTableCellScope</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

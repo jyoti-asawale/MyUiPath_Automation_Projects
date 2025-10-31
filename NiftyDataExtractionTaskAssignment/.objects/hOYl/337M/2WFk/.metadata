@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Equity Market Watch, Live Nifty & Sensex",
+  "Type": "Screen",
+  "Id": "2WFk6Js8GEufx9zq0vFbRA",
+  "Reference": "bC5bUw3dnkKcFhz4R8WGGg/2WFk6Js8GEufx9zq0vFbRA",
+  "ParentRef": "bC5bUw3dnkKcFhz4R8WGGg/337MJwjGh0qegTJvit_Rjw",
+  "Created": "2025-08-29T06:35:33.8708453Z",
+  "Updated": "2025-08-29T06:35:33.8708453Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

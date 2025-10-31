@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DEVGnj8910qvc03jVJlKYw" Reference="erzH4y0HLUGV4OtSt-Q8qg/MBigEEoJnkW9r-W-OAxpFQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="makemytrip.com" CVScreenId="60d2ad8d-4a68-429a-8edd-11c933cb1b9c" DesignTimeRectangle="434, 224, 52, 64" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='*Flights*' tag='A' /&gt;" Guid="f7ef0c93-0ae8-4737-bdfa-1afde5ab6512" ScopeSelectorArgument="&lt;html app='msedge.exe' title='MakeMyTrip - #1 Travel Website 50% OFF on Hotels, Flights &amp;amp; Holiday' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1fc5fc4586d37b8931e4d24417c4baa6.png" xmlns="">0GL_7amB59EqvyvZIGycovQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

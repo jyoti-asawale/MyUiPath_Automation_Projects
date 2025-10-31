@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT srchInput(2)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "N2r-onYhg06zNGG8cSHgBQ",
+  "Reference": "jqdSfgJTlEOoXWWwZIvL_w/N2r-onYhg06zNGG8cSHgBQ",
+  "ParentRef": "jqdSfgJTlEOoXWWwZIvL_w/miDujIZhk0CaflIuoa530w",
+  "Created": "2025-08-26T07:13:04.7493824Z",
+  "Updated": "2025-08-26T07:13:04.7493824Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

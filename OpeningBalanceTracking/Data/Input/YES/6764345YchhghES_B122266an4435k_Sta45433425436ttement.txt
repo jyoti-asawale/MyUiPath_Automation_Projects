@@ -1,0 +1,9 @@
+YES Bank Statement
+Account Holder: Jane Smith
+Account Number: 9876543210
+Statement Period: Oct 1 - Oct 27, 2025
+
+Date         Description                Amount       Balance
+01-Oct-2025  UPI Payment                -500.00      45000.00
+10-Oct-2025  Salary Credit              +60000.00    105000.00
+22-Oct-2025  Credit Card Bill Payment   -15000.00    90000.00

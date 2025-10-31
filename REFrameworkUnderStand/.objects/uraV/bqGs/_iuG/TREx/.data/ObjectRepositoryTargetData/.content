@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kLbHGrunL0eTfoSddTfplg" Reference="tvHKvoHw-UiKJ9IB0n5o2Q/TRExs7L380ivOw8rbA-CUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="04bd1e88-3880-4668-98c5-90e8ae74e537" DesignTimeRectangle="1040, 285, 75, 36" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' class='PZPZlf ssJ7i B5dxMb' /&gt;" Guid="6bda9527-68ca-4f2d-bbdb-4cabb2ce262c" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Germanycapital - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1169, 326, 16, 16" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl parentid='ow18' tag='svg' type='' class='' aaname='' /&gt;" Guid="c4e48d78-e79a-4a4b-af3d-a945800008a3" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="17473c3aed740bb43a0f421bb43d737e.png" xmlns="">0t0mnervL80iqUSXkNNo0kA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

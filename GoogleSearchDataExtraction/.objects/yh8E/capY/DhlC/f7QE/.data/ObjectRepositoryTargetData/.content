@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hHqDBhEHJUe6qgIqE1OFnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/webhp" CVScreenId="eee3bca7-710f-45d9-b9c0-7277bd06e7b9" CvElementArea="785, 580, 131, 40" CvTextArea="804, 594, 94, 16" CvTextArgument="Google Search" CvType="Button" DesignTimeRectangle="788, 583, 127, 36" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-role='button' type='submit' tag='INPUT' class='gNO89b' aaname='Google Search' check:text='Google Search' /&gt;" Guid="6d07f106-c237-491d-a65f-80d96d578ac6" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Google' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="eee3bca7-710f-45d9-b9c0-7277bd06e7b9" CvElementArea="924, 581, 209, 40" CvTextArea="943, 592, 172, 19" CvTextArgument="ض5j6qLبs 6TGOT فu8" CvType="Button" DesignTimeRectangle="927, 583, 205, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='அதிர்ஷ்டம் என் பக்கம்' type='submit' tag='INPUT' class='RNmpXc' aaname='அதிர்ஷ்டம் என் பக்கம்' check:text='அதிர்ஷ்டம் என் பக்கம்' /&gt;" Guid="e49fdd49-d961-4e1b-9ee9-cdb90de6a9a5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ffd625f1fed153e86ab8c4f79fda0599.png" xmlns="">05tnQSybL3kixws_094u_bg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

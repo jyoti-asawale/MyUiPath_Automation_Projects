@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge MakeMyTrip - #1 Travel Website 50% OFF on Hotels, Flights & Holiday",
+  "Type": "App",
+  "Id": "0rGlHO4k8UqP9tpFwBZDog",
+  "Reference": "erzH4y0HLUGV4OtSt-Q8qg/0rGlHO4k8UqP9tpFwBZDog",
+  "Created": "2025-09-02T09:24:32.4021962Z",
+  "Updated": "2025-09-02T09:24:32.4021962Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="r-oXfyuj10m6AZfvXqDoKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="0388d06b-9853-4da2-8acf-effb3cf28300" CvElementArea="430, 506, 94, 35" CvTextArea="453, 516, 46, 16" CvTextArgument="Accept" CvType="Button" DesignTimeRectangle="430, 506, 93, 35" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='btnDepositAccept' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='btnDepositAccept' check:text='Accept' /&gt;" Guid="1e1aee44-09a4-437d-8d56-f09b028c63bf" ScopeSelectorArgument="&lt;wnd app='anytellerdemo.exe' ctrlname='frmAnyTeller' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0388d06b-9853-4da2-8acf-effb3cf28300" CvElementArea="266, 506, 94, 35" CvTextArea="290, 516, 43, 13" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="266, 506, 93, 35" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='btnDepositCancel' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='btnDepositCancel' check:text='Cancel' /&gt;" Guid="46bcfd90-d6b5-47f0-af55-100e7a730a6c" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b695430f90aa863406f8609e600d0f40.png" xmlns="">0sbnv2z8Gp06q_YVR6XpK0Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,30 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "InvoiceTotal&Sequence_3",
+        "InvoiceDate&Sequence_3",
+        "textAfterDate&Sequence_3",
+        "InvoiceData&Sequence_3",
+        "dt_pdfData&Sequence_1",
+        "dt_pdfextractedData&Sequence_1",
+        "FolderPath&Sequence_1",
+        "dt_DataTable&Sequence_1",
+        "dt_extractedData&Sequence_3"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

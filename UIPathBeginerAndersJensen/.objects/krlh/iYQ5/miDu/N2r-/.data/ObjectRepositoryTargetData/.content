@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KSeqlCJQW0WG933LF0-L4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="global.jdsports.com" CVScreenId="08c194b4-5983-445c-bb31-7dde8ecf19ff" DesignTimeRectangle="987, 240, 310, 40" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='srchInput' tag='INPUT' /&gt;" Guid="3bffe046-38f7-4e44-8f00-12ddf94df5d3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='JD Sports Global' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ba2c3489cdbc2359a5258c18b1e36442.png" xmlns="">0rn6XZbtTwUOWsC4XQuVZmw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

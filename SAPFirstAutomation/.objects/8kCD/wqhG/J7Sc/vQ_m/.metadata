@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Supplier  S…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "vQ_m0dFUo06boP9ojKZy2Q",
+  "Reference": "sku5gUJGK0mqYKZ5ptZcbw/vQ_m0dFUo06boP9ojKZy2Q",
+  "ParentRef": "sku5gUJGK0mqYKZ5ptZcbw/J7ScBH5Gk0eomlG_HXZzrQ",
+  "Created": "2025-09-03T05:39:30.3912143Z",
+  "Updated": "2025-09-03T05:39:30.3912143Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

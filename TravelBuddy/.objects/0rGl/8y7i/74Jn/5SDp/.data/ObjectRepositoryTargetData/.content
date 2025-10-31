@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="C_ZxOzJ7okeOmArmDaLgkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="makemytrip.com/flights" DesignTimeRectangle="887, 671, 53, 40" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl class='dateInnerCell' idx='25' parentid='top-banner' tag='DIV' /&gt;" Guid="38d7b9b8-6955-45ef-83f1-1fa2b73bfae6" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Flight Booking, Cheap Flights , Air Ticket Booking at Lowest Airfare | MakeMyTrip' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="af24f21e7b64fa3a8967bd475e314efe.png" xmlns="">0BjPY07593ECMaZSwZsIrKg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

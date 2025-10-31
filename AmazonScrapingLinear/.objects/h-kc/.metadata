@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Amazon.in  join amazon prime",
+  "Type": "App",
+  "Id": "h-kcB1SF5EOIElqxpcFlTg",
+  "Reference": "UbyHXCYBqEmja6JiMQkBpg/h-kcB1SF5EOIElqxpcFlTg",
+  "Created": "2025-08-19T06:29:46.1311623Z",
+  "Updated": "2025-08-19T06:29:46.1311623Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

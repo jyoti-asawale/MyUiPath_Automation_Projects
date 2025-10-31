@@ -1,0 +1,14 @@
+﻿{
+  "Name": "App passwords",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "_i-8E6lc70ClNPTMBCSEeg",
+  "Reference": "cL4L3seXmUe3S96Oj2hy6g/_i-8E6lc70ClNPTMBCSEeg",
+  "ParentRef": "cL4L3seXmUe3S96Oj2hy6g/dapXRRmIgkqvWchZ2oWcSg",
+  "Created": "2025-08-22T07:33:10.315195Z",
+  "Updated": "2025-08-22T07:33:10.315195Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

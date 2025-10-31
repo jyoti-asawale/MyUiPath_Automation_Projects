@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ytjGgKA1akCxcmXSPXuiSw" Reference="q83hRlUBWkidvrdWqf_v1A/uTjOrICybku349n7G7hcPw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/68f9bfca13adce38c936803c/8/true" CVScreenId="877c328f-7ece-4148-8394-cd53db5dc018" CvElementArea="743, 634, 239, 53" CvTextArea="765, 652, 193, 19" CvTextArgument="Apply For Another Loan" CvType="Button" DesignTimeRectangle="744, 636, 236, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='applyForNewLoanButton' tag='BUTTON' /&gt;" Guid="26a72680-b04f-460b-9506-0954cf149b1d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="15dbd98c5e0b298cf4f90136c755a971.png" xmlns="">0fJlTGFhVxUWL7t_VO38C1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

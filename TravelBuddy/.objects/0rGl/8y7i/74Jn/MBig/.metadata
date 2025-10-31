@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Flights Flights",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "MBigEEoJnkW9r-W-OAxpFQ",
+  "Reference": "erzH4y0HLUGV4OtSt-Q8qg/MBigEEoJnkW9r-W-OAxpFQ",
+  "ParentRef": "erzH4y0HLUGV4OtSt-Q8qg/74Jn3KyG2kmQ9FzRWqextg",
+  "Created": "2025-09-02T09:26:09.3362468Z",
+  "Updated": "2025-09-02T09:26:09.3362468Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

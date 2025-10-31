@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Bing Videos",
+  "Type": "App",
+  "Id": "sJUMSBRrD0GeC80B-AudEQ",
+  "Reference": "OP23XV21WUeTrm_q1qQwrQ/sJUMSBRrD0GeC80B-AudEQ",
+  "Created": "2025-10-08T05:35:29.094578Z",
+  "Updated": "2025-10-08T05:35:29.094578Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

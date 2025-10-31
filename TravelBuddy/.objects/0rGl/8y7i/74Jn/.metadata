@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge MakeMyTrip - #1 Travel Website 50% OFF o",
+  "Type": "Screen",
+  "Id": "74Jn3KyG2kmQ9FzRWqextg",
+  "Reference": "erzH4y0HLUGV4OtSt-Q8qg/74Jn3KyG2kmQ9FzRWqextg",
+  "ParentRef": "erzH4y0HLUGV4OtSt-Q8qg/8y7iyNESV0i5tZJZa3gGgw",
+  "Created": "2025-09-02T09:24:32.5276466Z",
+  "Updated": "2025-09-02T09:24:32.5276466Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

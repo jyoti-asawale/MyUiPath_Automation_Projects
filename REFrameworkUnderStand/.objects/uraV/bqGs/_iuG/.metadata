@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Google",
+  "Type": "Screen",
+  "Id": "_iuGtblvSUKmtm6Nr4xBRw",
+  "Reference": "tvHKvoHw-UiKJ9IB0n5o2Q/_iuGtblvSUKmtm6Nr4xBRw",
+  "ParentRef": "tvHKvoHw-UiKJ9IB0n5o2Q/bqGsXycYzkKdDOAdX3kXCw",
+  "Created": "2025-08-29T07:19:33.6725909Z",
+  "Updated": "2025-08-29T07:19:33.6725909Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

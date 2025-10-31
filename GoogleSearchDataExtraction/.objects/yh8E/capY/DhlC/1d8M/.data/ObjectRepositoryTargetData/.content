@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tZ9BfKSiy0CotXmATfonhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/webhp" CVScreenId="eee3bca7-710f-45d9-b9c0-7277bd06e7b9" CvElementArea="665, 500, 587, 55" CvType="InputBox" DesignTimeRectangle="716, 503, 403, 50" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' type='' class='gLFyf' aaname='தேடு' /&gt;" Guid="d0d67f25-7ca4-410e-8008-43f7b3baffd8" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Google' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1131, 516, 24, 24" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='svg' aaname='' /&gt;" Guid="1a595c32-3fc9-464a-8d23-cd8ebea85894" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="01efa96b5b8312cd84286ea42db06a31.png" xmlns="">0hjnn9PZUbUSIt06ol06CaA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

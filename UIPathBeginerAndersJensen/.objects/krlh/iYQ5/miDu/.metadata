@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome JD Sports Global",
+  "Type": "Screen",
+  "Id": "miDujIZhk0CaflIuoa530w",
+  "Reference": "jqdSfgJTlEOoXWWwZIvL_w/miDujIZhk0CaflIuoa530w",
+  "ParentRef": "jqdSfgJTlEOoXWWwZIvL_w/iYQ5ONMz90WDc-6kja1BPw",
+  "Created": "2025-08-26T06:48:24.2670906Z",
+  "Updated": "2025-08-26T06:48:24.2670906Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

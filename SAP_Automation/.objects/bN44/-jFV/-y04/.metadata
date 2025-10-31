@@ -1,0 +1,13 @@
+﻿{
+  "Name": "General Table Display",
+  "Type": "Screen",
+  "Id": "-y043qjQtk2rCCvoDz3tLw",
+  "Reference": "lfmjkmFdKUSuFm_XIeg8WA/-y043qjQtk2rCCvoDz3tLw",
+  "ParentRef": "lfmjkmFdKUSuFm_XIeg8WA/-jFV8mUm9EmgauK4Z6z40w",
+  "Created": "2025-10-31T06:01:16.652952Z",
+  "Updated": "2025-10-31T06:01:16.652952Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "frmAnyTeller",
+  "Type": "App",
+  "Id": "1jSVmPS3e0u8_GXaaYrFUg",
+  "Reference": "LS3oj8RkCUq_wcxGeISCqA/1jSVmPS3e0u8_GXaaYrFUg",
+  "Created": "2025-08-18T06:41:15.4874862Z",
+  "Updated": "2025-08-18T06:41:15.4874862Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "User options",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MNK3xHejt0Cqi5dcTivNIw",
+  "Reference": "JgyIqGYm1EqKuLY4wsL8LQ/MNK3xHejt0Cqi5dcTivNIw",
+  "ParentRef": "JgyIqGYm1EqKuLY4wsL8LQ/vTJNO7giyEiIMTKLfTBjzg",
+  "Created": "2025-08-20T13:14:11.120518Z",
+  "Updated": "2025-08-20T13:14:11.120518Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome JD Sports Global",
+  "Type": "App",
+  "Id": "krlhGOE5bUaYIniD4FxEEw",
+  "Reference": "jqdSfgJTlEOoXWWwZIvL_w/krlhGOE5bUaYIniD4FxEEw",
+  "Created": "2025-08-26T06:48:24.2217257Z",
+  "Updated": "2025-08-26T06:48:24.2217257Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

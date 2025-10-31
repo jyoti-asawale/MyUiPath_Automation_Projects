@@ -1,0 +1,263 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ucas="clr-namespace:UiPath.Core.Activities.SAP;assembly=UiPath.UiAutomation.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Core.Activities.SAP</x:String>
+      <x:String>System.Reflection</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1281,1954" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NSAPLogon AttachMode="ByInstance" DisplayName="SAP Logon" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,811" sap2010:WorkflowViewState.IdRef="NSAPLogon_1" IsDisplayNameAuto="True" ScopeGuid="b79dbd8e-f817-407c-9e04-7a2f945a652c" Version="V2">
+      <uix:NSAPLogon.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,590" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NSAPLogin Client="200" DisplayName="SAP Login" sap:VirtualizedContainerService.HintSize="416,354" sap2010:WorkflowViewState.IdRef="NSAPLogin_1" IsSecure="True" Language="EN" Option="Single" SecurePassword="[New System.Net.NetworkCredential(&quot;&quot;, &quot;Welcome@4321&quot;).SecurePassword]" Username="STEP_01" Version="V5" />
+            <uix:NSAPCallTransaction DisplayName="Call Transaction" sap:VirtualizedContainerService.HintSize="416,174" sap2010:WorkflowViewState.IdRef="NSAPCallTransaction_1" Prefix="/n" Transaction="SE16N" Version="V5" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NSAPLogon.Body>
+      <uix:NSAPLogon.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" Arguments="AIS WEB GUI" FilePath="C:\Program Files (x86)\SAP\FrontEnd\SAPgui\saplogon.exe" Version="V2" />
+      </uix:NSAPLogon.TargetApp>
+    </uix:NSAPLogon>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="General Table Display" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,1120" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="89c62479-74e1-4d06-ac40-ed91abef9d32" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,828" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'CTextField Where-Used l…(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="89c62479-74e1-4d06-ac40-ed91abef9d32" Text="EKKO" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="-G-x6R85vEKfqjAObSRyjw" DesignTimeRectangle="230, 156, 309, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtGD-TAB' /&gt;" Guid="82741a53-69cf-4dd8-99d0-cee39a022e94" InformativeScreenshot="2fd5fe1968c9297fb395ff5bb50c7482.png" Reference="lfmjkmFdKUSuFm_XIeg8WA/VMNLzDn7F0ekr1POObLRew" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='General Table Display' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NSAPClickToolbarButton DisplayName="Click Toolbar Button 'Toolbar tbar[1](1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,190" sap2010:WorkflowViewState.IdRef="NSAPClickToolbarButton_6" Item="Online   (F8)" ScopeIdentifier="89c62479-74e1-4d06-ac40-ed91abef9d32" Version="V5">
+              <uix:NSAPClickToolbarButton.Items>
+                <scg:List x:TypeArguments="x:String" Capacity="18">
+                  <x:String>More (Alt+F12)</x:String>
+                  <x:String xml:space="preserve">Online   (F8)</x:String>
+                  <x:String xml:space="preserve">Background Processing   (Ctrl+F8)</x:String>
+                  <x:String xml:space="preserve">Number of Entries   (F7)</x:String>
+                  <x:String xml:space="preserve">Select All   (Shift+F1)</x:String>
+                  <x:String xml:space="preserve">Select Key Fields for Output   (Ctrl+F6)</x:String>
+                  <x:String xml:space="preserve">Deselect All   (Shift+F6)</x:String>
+                  <x:String xml:space="preserve">Delete Row   (Shift+F2)</x:String>
+                  <x:String xml:space="preserve">Delete All Entries   (Ctrl+F1)</x:String>
+                  <x:String xml:space="preserve">Narrow Column Width   (Ctrl+F4)</x:String>
+                  <x:String xml:space="preserve">Normal Column Width   (Ctrl+F5)</x:String>
+                  <x:String xml:space="preserve">Sort by Fields Used   (Ctrl+Shift+F1)</x:String>
+                  <x:String xml:space="preserve">Undo Sorting of Selection Fields   (Ctrl+Shift+F2)</x:String>
+                  <x:String xml:space="preserve">Delete Sorting of Selection Fields   (Ctrl+Shift+F7)</x:String>
+                  <x:String xml:space="preserve">Set cursor on next sel. crit.   (Ctrl+Shift+F4)</x:String>
+                  <x:String xml:space="preserve">Set cursor on previous sel. crit.   (Ctrl+Shift+F3)</x:String>
+                  <x:String xml:space="preserve">Change Settings   (Ctrl+F12)</x:String>
+                  <x:String xml:space="preserve">Where-Used List   (Ctrl+F2)</x:String>
+                </scg:List>
+              </uix:NSAPClickToolbarButton.Items>
+              <uix:NSAPClickToolbarButton.Target>
+                <uix:TargetAnchorable ContentHash="o0v8CKEVhU-POq_idcEkZQ" DesignTimeRectangle="16, 88, 1904, 48" ElementType="Toolbar" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='tbar[1]' /&gt;" Guid="75dc8f11-d85d-4af1-bfa7-ef27c2d4299a" InformativeScreenshot="7ab6c9fc7422d07e2dc8e320b1aa33e5.png" Reference="lfmjkmFdKUSuFm_XIeg8WA/EFdYgt_EaEih34w2YJQ2Qw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='General Table Display' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NSAPClickToolbarButton.Target>
+            </uix:NSAPClickToolbarButton>
+            <ucas:SelectMenuItem ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" AlterIfDisabled="True" DisplayName="Select Menu Item 'GridView  SAPGUI.GridVi...'" sap:VirtualizedContainerService.HintSize="416,193" sap2010:WorkflowViewState.IdRef="SelectMenuItem_2" Item="Export/Spreadsheet">
+              <ucas:SelectMenuItem.Items>
+                <scg:List x:TypeArguments="x:String" Capacity="32">
+                  <x:String>Details</x:String>
+                  <x:String>Sort in Ascending Order</x:String>
+                  <x:String>Sort in Descending Order</x:String>
+                  <x:String>Find...</x:String>
+                  <x:String>Set Filter...</x:String>
+                  <x:String>Set Filter.../Set Filter...</x:String>
+                  <x:String>Set Filter.../Delete Filter</x:String>
+                  <x:String>Total</x:String>
+                  <x:String>Total/Total</x:String>
+                  <x:String>Total/Mean Value</x:String>
+                  <x:String>Total/Minimum</x:String>
+                  <x:String>Total/Maximum</x:String>
+                  <x:String>Print</x:String>
+                  <x:String>Views/List Output</x:String>
+                  <x:String>Views/Grid</x:String>
+                  <x:String>Views/Excel inplace</x:String>
+                  <x:String>Export/Spreadsheet</x:String>
+                  <x:String>Export/Word processing</x:String>
+                  <x:String>Export/Local File</x:String>
+                  <x:String>Export/Send</x:String>
+                  <x:String>Export/SAPoffice Folders</x:String>
+                  <x:String>Export/ABC Analys.</x:String>
+                  <x:String>Export/HTML download</x:String>
+                  <x:String>Export/Display Graphic</x:String>
+                  <x:String>Change Layout...</x:String>
+                  <x:String>Change Layout.../Change Layout...</x:String>
+                  <x:String>Change Layout.../Choose Layout...</x:String>
+                  <x:String>Change Layout.../Save Layout...</x:String>
+                  <x:String>Change Layout.../Manage Layouts</x:String>
+                  <x:String>End User Documentation</x:String>
+                  <x:String>Detail View</x:String>
+                  <x:String>Show\/Hide Empty Columns</x:String>
+                </scg:List>
+              </ucas:SelectMenuItem.Items>
+              <ucas:SelectMenuItem.Target>
+                <ui:Target Element="{x:Null}" Id="ceefd90d-d232-471e-a68a-c42e417c5c3d" InformativeScreenshot="92d17f4534fbf085da52a06f194ecbac" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='EKKO: Display of Entries Found' /&gt;&lt;sap id='shellcont/shell' /&gt;">
+                  <ui:Target.ClippingRegion>
+                    <ui:Region Rectangle="464, 1, 52, 30" />
+                  </ui:Target.ClippingRegion>
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ucas:SelectMenuItem.Target>
+            </ucas:SelectMenuItem>
+            <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'Button  Export to...'" sap:VirtualizedContainerService.HintSize="416,132" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT">
+              <ui:Click.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </ui:Click.CursorPosition>
+              <ui:Click.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="095a696e-4173-4f4e-ba18-9f4025550db2" InformativeScreenshot="1587b62ff578a155e24f871db93ba4bf" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='Export as' idx='*' /&gt;&lt;sap id='tbar[0]/btn[20]' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:Click.Target>
+            </ui:Click>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 1056" ContentHash="Cisl_2TaZ0uIr02arKE2Wg" FilePath="C:\Program Files (x86)\SAP\FrontEnd\SAPgui\saplogon.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE8SURBVFhHYxgFo2AUjIJBAxxrVls61ay5T2dcC7Ue7AAnoMB/emHHmjWz7KtXMkGtp68DgJbPsCtfzQi1GgLo5QCg5dMcy1cgLH//5UcECG89fa+5dsnR/5Ti0nkH/ztWrcJuefWaKXYVq1B9/v7Lz//Uwk/ffP6f3LX2v335cmyWT7KqQPI5DGAziBwMsjy+ddl/m6IFQMtWo1s+wbZ4CablIIDNMFLxk9ef/se1LMVuec2aPrMStGBHBtgMJAWDLI8FWV6M1fIeqDW4AdCQxSB89f7LfWsPXfm/9uBlknBsCzDYsVlevboLagVxwKZovotd6ZL/diWLScL25cuwWL6mA2os8QBoCFXKAWCwt0GNJA1QqSBqhhpHOqDUAUCfN0KNIg8AHaAJNGg+mTgXaswoGAWjYBSQCBgYAMLf0dVJBbU9AAAAAElFTkSuQmCC" InformativeScreenshot="491c1e0cfb241fce970144a6cd9edb51.png" Reference="lfmjkmFdKUSuFm_XIeg8WA/-y043qjQtk2rCCvoDz3tLw" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='General Table Display' /&gt;" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

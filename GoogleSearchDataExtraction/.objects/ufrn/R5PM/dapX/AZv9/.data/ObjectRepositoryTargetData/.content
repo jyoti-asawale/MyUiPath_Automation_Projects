@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ax6iS1I6VUGSNocKh0cl5Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="ad461a9d-39b9-414e-bcd8-fd12ae61f795" CvTextArea="352, 305, 45, 13" CvTextArgument="Videos" CvType="Text" DesignTimeRectangle="354, 302, 42, 31" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Videos' parentid='cnt' tag='SPAN' type='' class='R1QWuf' check:innerText='Videos' /&gt;" Guid="095c4233-0ba1-4624-94d9-268a76bee1ae" ScopeSelectorArgument="&lt;html app='chrome.exe' title='uipath academy - Google Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ad461a9d-39b9-414e-bcd8-fd12ae61f795" CvTextArea="312, 305, 18, 13" CvTextArgument="All" CvType="Text" DesignTimeRectangle="314, 302, 16, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='All' parentid='cnt' tag='SPAN' type='' class='R1QWuf' check:innerText='All' /&gt;" Guid="ebb0905a-4e66-4714-ad79-f017d3008f50" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="de695fc9ea11a5141ce9a05d3042d96b.png" xmlns="">0UehOG3wuukm_ls3Gn3R7nQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

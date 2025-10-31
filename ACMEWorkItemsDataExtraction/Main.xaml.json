@@ -1,0 +1,33 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "username",
+      "DisplayName": "username",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "jyoti.asawale@steponestepahead.com",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "password",
+      "DisplayName": "password",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "Kishor@123",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

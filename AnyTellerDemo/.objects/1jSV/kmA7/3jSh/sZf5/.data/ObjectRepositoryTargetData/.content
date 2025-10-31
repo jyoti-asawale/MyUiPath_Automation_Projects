@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wywVikmvTUGJk1PcrEdtHw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4d0dc9fb-c777-430a-8e9b-cfef51dbdf3b" CvElementArea="330, 214, 114, 24" CvType="InputBox" DesignTimeRectangle="331, 215, 112, 22" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='txtDepositOnUSCheck' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='txtDepositOnUSCheck' /&gt;" Guid="a2f3ec49-ae7f-4f03-b191-4bddb79d02f7" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='anytellerdemo.exe' ctrlname='frmAnyTeller' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4d0dc9fb-c777-430a-8e9b-cfef51dbdf3b" CvTextArea="231, 219, 80, 13" CvTextArgument="On Us Check" CvType="Text" DesignTimeRectangle="229, 218, 85, 16" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='Label11' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='pnlMain' /&gt;&lt;wnd ctrlname='grpDeposit' /&gt;&lt;wnd ctrlname='Label11' check:text='On Us Check' /&gt;" Guid="38642e99-c9df-49d0-b0d0-7ccc43524bfe" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1ac7d540e0389ea6d3774a554a9ef13b.png" xmlns="">0hW7g5zkyL0qXYtBBvkTjLA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

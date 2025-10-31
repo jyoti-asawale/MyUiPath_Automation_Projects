@@ -1,0 +1,13 @@
+﻿{
+  "Name": "One Way",
+  "Type": "Element",
+  "Id": "JL36kZ_bp0CZ9bQC0Yruuw",
+  "Reference": "erzH4y0HLUGV4OtSt-Q8qg/JL36kZ_bp0CZ9bQC0Yruuw",
+  "ParentRef": "erzH4y0HLUGV4OtSt-Q8qg/74Jn3KyG2kmQ9FzRWqextg",
+  "Created": "2025-09-02T09:33:40.2072543Z",
+  "Updated": "2025-09-02T09:33:40.2072543Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

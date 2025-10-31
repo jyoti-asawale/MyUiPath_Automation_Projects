@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Create Purchase Order",
+  "Type": "Screen",
+  "Id": "J7ScBH5Gk0eomlG_HXZzrQ",
+  "Reference": "sku5gUJGK0mqYKZ5ptZcbw/J7ScBH5Gk0eomlG_HXZzrQ",
+  "ParentRef": "sku5gUJGK0mqYKZ5ptZcbw/wqhGiKNkQEeoGwK8Iow8cA",
+  "Created": "2025-09-03T05:19:30.0027324Z",
+  "Updated": "2025-09-03T05:19:30.0027324Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

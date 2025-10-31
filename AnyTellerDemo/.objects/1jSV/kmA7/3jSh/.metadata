@@ -1,0 +1,13 @@
+﻿{
+  "Name": "frmAnyTeller",
+  "Type": "Screen",
+  "Id": "3jShKe1IY0qpgM6h4GgZ5Q",
+  "Reference": "LS3oj8RkCUq_wcxGeISCqA/3jShKe1IY0qpgM6h4GgZ5Q",
+  "ParentRef": "LS3oj8RkCUq_wcxGeISCqA/kmA7SwFl5UKvs4Fde_DJ9w",
+  "Created": "2025-08-18T06:41:15.5312248Z",
+  "Updated": "2025-08-18T06:41:15.5312248Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

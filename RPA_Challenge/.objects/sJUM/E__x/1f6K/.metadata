@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Bing Videos",
+  "Type": "Screen",
+  "Id": "1f6K3FRtZESwcpHuFxkTfw",
+  "Reference": "OP23XV21WUeTrm_q1qQwrQ/1f6K3FRtZESwcpHuFxkTfw",
+  "ParentRef": "OP23XV21WUeTrm_q1qQwrQ/E__x9ey-rkOFdfS84N52jQ",
+  "Created": "2025-10-08T05:35:29.1469026Z",
+  "Updated": "2025-10-08T05:35:29.1469026Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

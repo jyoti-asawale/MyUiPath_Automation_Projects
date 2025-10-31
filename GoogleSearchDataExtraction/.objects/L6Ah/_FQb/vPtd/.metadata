@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Automation Explorer (v2023.10) Course  U",
+  "Type": "Screen",
+  "Id": "vPtdv7h9QkiwDbGSQKwMUA",
+  "Reference": "cL4L3seXmUe3S96Oj2hy6g/vPtdv7h9QkiwDbGSQKwMUA",
+  "ParentRef": "cL4L3seXmUe3S96Oj2hy6g/_FQb_7R1AUGdFix1zQ8R4w",
+  "Created": "2025-08-22T07:08:05.1301849Z",
+  "Updated": "2025-08-22T07:08:05.1301849Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

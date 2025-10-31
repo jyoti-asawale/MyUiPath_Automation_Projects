@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tgn17fAQpkO48Th92ksPNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.in/s" CVScreenId="7e4d1d1e-5148-4a15-b1f5-8b76e3de8966" CvElementArea="416, 135, 1024, 42" CvType="InputBox" DesignTimeRectangle="429, 138, 1007, 38" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='twotabsearchtextbox' tag='INPUT' type='text' class='nav-input nav-progressive-attribute' placeholder='Search Amazon.in' aaname='Search Amazon.in' /&gt;" Guid="462602f8-54e6-44ab-b51f-a6c4576e2e4d" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Amazon.in : join amazon prime' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7e4d1d1e-5148-4a15-b1f5-8b76e3de8966" CvElementArea="375, 136, 55, 42" CvType="InputBox" DesignTimeRectangle="388, 141, 19, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='nav-search-label-id' tag='SPAN' type='' class='nav-search-label nav-progressive-content' aaname='All' check:innerText='All' /&gt;" Guid="49e8ead2-c14c-43fa-8cda-4822f240855c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f89d259186d4b21520e7ef6d52abfbde.png" xmlns="">0r_kelrXFXU65aMZA-IG9mQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

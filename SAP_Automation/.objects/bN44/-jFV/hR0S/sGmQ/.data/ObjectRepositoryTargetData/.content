@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FFnsebrfh0e3VR7cN8e-fA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="480, 320, 61, 34" ElementVisibilityArgument="Interactive" Guid="f7c41c7a-2f25-403c-a06d-bc0d4db02f3b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAD0AAAAiCAYAAADs4tGnAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGtSURBVGhD7Zm9SsRAFIWntPQRxMK38CVEEHsRLC19Aot9BQvBxp9CEDsLCxvZ0nLBRsFGVm0kCMLIJxmJ8d5xNhsnY2YPnCLJTXK+yZ1kmTXj5xebm2fQudgURWFz8wza59H92K7sXtiFjSM7t7qfrMlHTvJKHNj4DjpTM79+YJe2TuzZ8M4+PL3aFEUu8pGTvBqbYVSkA1VTw4WKt/fy8mmLnOTV2AztIB2omhpG8D+JvBqbYR5IB6qmJtWW1kRejS0Yuq7B6c3Xy0Pz4uZxWd2NyCDxNIbe3ru2a4PLckuWdF5MdQLdtaJBL++cf9b7zLkxxL0kntahmceHV7fl1k/xLojVIdGgf1NvoWlxLCkEmm4JGRj3BRmOHss93xUVGtHi0icr9EkzaL46B+zTn0NrLzDCVRUKjTTwEGBEjcST7JN2qoOHAqOo0ASbZk7X5cAnAUbRoTU1gUZu+kyi1qHdqDv7QKtqCt1EGltjaE29/nGiybWhz0yNGOJeEk/r0ClpauheLSJkuVyU5cJglkvA0k7JXICRo2WYK6mafOT0PczZ3zq5OEPown4AmuLtGAth5bsAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='EKKO: Display of Entries Found' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c59bc0d2cace5ea8dab72e6c080234b5.png" xmlns="">0zHt55J6VZUyoZ5zai2VJnQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SAPClickToolbarButton</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
