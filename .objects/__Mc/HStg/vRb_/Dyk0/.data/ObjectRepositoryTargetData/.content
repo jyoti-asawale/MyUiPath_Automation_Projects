@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="28HTrIHNMEWoVVrdYe4DJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/invoices/search" CVScreenId="23bb2ccf-ce20-4806-8f57-84eca0b83615" CvElementArea="458, 570, 73, 37" CvTextArea="472, 581, 46, 13" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="460, 571, 70, 34" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='buttonSearch' tag='BUTTON' type='button' class='btn btn-primary' aaname='Search' check:innerText='Search' /&gt;" Guid="1c470a95-68ce-4770-8cb6-1b586327f0b8" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="23bb2ccf-ce20-4806-8f57-84eca0b83615" CvElementArea="532, 569, 149, 37" CvTextArea="546, 581, 122, 16" CvTextArgument="Display All Invoices" CvType="Button" DesignTimeRectangle="534, 571, 146, 34" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='buttonShowAll' tag='BUTTON' type='button' class='btn btn-secondary' aaname='Display All Invoices' check:innerText='Display All Invoices' /&gt;" Guid="ee117b7c-6d38-4256-a3a0-2350a7f6a53e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e0df4402a62bebcfed9a3d839217ef1e.png" xmlns="">0mhaT5enHN0GpXmr8Rqt18Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

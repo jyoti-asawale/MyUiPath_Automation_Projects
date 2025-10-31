@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Invoices Search for Inv…",
+  "Type": "Element",
+  "Id": "HoDNAeGYeEGIzSFBqiocwQ",
+  "Reference": "WhbD191S4k2BVgYPX4Fnnw/HoDNAeGYeEGIzSFBqiocwQ",
+  "ParentRef": "WhbD191S4k2BVgYPX4Fnnw/rl1ydHmGb0WAZeSOaULVQQ",
+  "Created": "2025-08-21T07:23:36.5839501Z",
+  "Updated": "2025-08-21T07:23:36.5839501Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

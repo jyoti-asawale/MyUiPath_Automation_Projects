@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search for Invoice(3)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "2uqUBEKue06fLIMyyn5kFA",
+  "Reference": "WhbD191S4k2BVgYPX4Fnnw/2uqUBEKue06fLIMyyn5kFA",
+  "ParentRef": "WhbD191S4k2BVgYPX4Fnnw/rl1ydHmGb0WAZeSOaULVQQ",
+  "Created": "2025-08-21T09:20:26.334282Z",
+  "Updated": "2025-08-21T09:20:26.334282Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
